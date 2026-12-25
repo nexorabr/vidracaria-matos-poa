@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Vidraçaria Matos | Box, janelas e vidros em Porto Alegre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--k:#111214;--k2:#1b1d20;--r:#ff4a2b;--p:#f1eee8;--t:#16171a;--m:#5b5d62;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Hind,sans-serif;color:var(--t);background:var(--p);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.ch{font-family:'Chakra Petch',sans-serif;line-height:1.02;letter-spacing:-.01em}
+section{padding:72px var(--pad)}
+.in{max-width:1180px;margin:0 auto}
+.btn{display:inline-block;background:var(--r);color:#111;font:700 17px 'Chakra Petch';padding:16px 26px;text-decoration:none;border-radius:2px}
+.btn.o{background:none;color:#fff;border:2px solid #fff}
+.tick{height:10px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 12px);opacity:.5;margin-bottom:18px;width:120px}
+.lab{font:600 13px 'Chakra Petch';letter-spacing:.14em;text-transform:uppercase;color:#b8321a;margin-bottom:10px}
+.dk{background:var(--k);color:#f3f1ec}.dk .lab{color:var(--r)}
+h2{font-size:clamp(34px,6vw,60px);margin-bottom:34px;max-width:15ch}
+nav{position:sticky;top:0;z-index:5;background:var(--k);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px var(--pad)}
+nav b{font:700 19px 'Chakra Petch';letter-spacing:.04em}nav a.b{color:var(--r);font:700 15px 'Chakra Petch';text-decoration:none;border:1px solid var(--r);padding:8px 14px}
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,1fr);background:var(--k);color:#fff}
+.hero .ph{aspect-ratio:4/3.4;overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--pad) 56px}
+.hero h1{font-size:clamp(40px,9.5vw,92px);margin-bottom:18px}.hero h1 em{font-style:normal;color:var(--r)}
+.hero p{max-width:46ch;margin-bottom:26px;color:#d8d6d0}
+.hero .nota{display:flex;gap:14px;align-items:center;margin-top:26px;font:600 15px 'Chakra Petch';color:#d8d6d0}.hero .nota b{font-size:40px;color:#fff}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.hero .ph{order:2;aspect-ratio:auto}.hero .tx{align-self:center;padding:60px var(--pad)}}
+.faixa{background:var(--r);color:#111;padding:20px var(--pad);font:700 19px 'Chakra Petch';display:flex;flex-wrap:wrap;gap:8px 36px;justify-content:center;text-align:center}
+.srv{display:grid;gap:34px}
+.srv article{display:grid;gap:16px;border-top:3px solid var(--k);padding-top:18px}
+.srv .ph{aspect-ratio:4/3;overflow:hidden;background:#ccc}.srv .ph img{width:100%;height:100%;object-fit:cover}
+.srv h3{font-size:30px}.srv p{color:var(--m)}
+.srv a{font:700 16px 'Chakra Petch';color:#b8321a;text-decoration:none}
+@media(min-width:800px){.srv{grid-template-columns:repeat(2,minmax(0,1fr))}.srv article:nth-child(5){grid-column:1/-1;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:30px}}
+.gal{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal figure{overflow:hidden;aspect-ratio:3/4;background:#222}.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure.w{grid-column:1/-1;aspect-ratio:16/10}.gal figure img{height:100%}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal figure.w{grid-column:span 2;aspect-ratio:auto}.gal figure{aspect-ratio:4/3}}
+.passos{display:grid;gap:28px}
+.passos div{border-left:3px solid var(--r);padding-left:20px}.passos .n{font:700 56px 'Chakra Petch';color:var(--r);line-height:1}
+.passos h3{font-size:26px;margin:6px 0}.passos p{color:#c9c7c1}
+.med{margin-top:40px;aspect-ratio:16/9;overflow:hidden}.med img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
+@media(min-width:800px){.passos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rev{display:grid;gap:20px}
+.rev blockquote{background:#fff;padding:26px;border-top:4px solid var(--r)}
+.rev blockquote p{font-size:18px;margin-bottom:14px}.rev cite{font:600 14px 'Chakra Petch';font-style:normal;color:var(--m)}.rev .st{color:var(--r);letter-spacing:3px;font-size:18px}
+@media(min-width:800px){.rev{grid-template-columns:repeat(2,minmax(0,1fr))}.rev blockquote.l{grid-column:1/-1}}
+form{max-width:760px}fieldset{border:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:22px}
+legend{font:700 22px 'Chakra Petch';margin-bottom:14px}
+fieldset label{display:block;border:2px solid #44464b;padding:14px 16px;cursor:pointer;color:#f3f1ec}
+label:has(input[type=checkbox]:checked){background:var(--r);border-color:var(--r);color:#111}
+label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form>label{display:block;margin-bottom:6px;color:#d8d6d0}
+form input[type=text]{width:100%;padding:14px;font:inherit;border:2px solid #44464b;background:#0b0c0d;color:#fff;margin-bottom:18px}
+[data-msg]{background:#0b0c0d;border-left:3px solid var(--r);padding:14px 16px;margin-bottom:20px;color:#d8d6d0}
+details{border-top:2px solid var(--k);padding:20px 0}details:last-child{border-bottom:2px solid var(--k)}
+summary{font:700 22px 'Chakra Petch';cursor:pointer}details p{margin-top:10px;color:var(--m);max-width:62ch}
+.hor{display:grid;gap:34px}.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;border-bottom:1px solid #3a3c40;padding:10px 0;color:#e8e6e0}
+.hor h3{font-size:30px;margin-bottom:12px}.hor p{color:#d8d6d0;margin-bottom:8px}
+@media(min-width:800px){.hor{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:#08090a;color:#8d8f94;padding:26px var(--pad) 26px;font-size:14px}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}@media(min-width:900px){.fixo{display:none}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<nav><b>VIDRAÇARIA MATOS</b><a class="b" data-botao-topo href="https://wa.me/5551993456288?text=Oi%2C%20Vidra%C3%A7aria%20Matos!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></nav>
+<header class="hero">
+ <div class="ph"><img src="img/box-hero.jpg" alt="Box de vidro de canto instalado em banheiro com azulejo branco" width="1200" height="1600"></div>
+ <div class="tx">
+  <div class="tick" style="color:#fff"></div>
+  <h1 data-abre="0">Box, janelas e vidros <em>sob medida</em> em Porto Alegre</h1>
+  <p data-abre="1">Vidraçaria no bairro Santa Tereza. A gente vai medir, indica a melhor solução e instala.</p>
+  <div data-abre="2" data-cta-topo><a class="btn" data-btn href="https://wa.me/5551993456288?text=Oi%2C%20Vidra%C3%A7aria%20Matos!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+  <div class="nota" data-abre="3"><b>4,8</b><span>nota no Google<br>71 avaliações de clientes</span></div>
+ </div>
+</header>
+<div class="faixa"><span>R. Neves, 357 · Santa Tereza</span><span>Seg a sex 9h às 18h · Sáb 9h às 13h</span></div>
+
+<section id="servicos"><div class="in">
+ <div class="lab">O que fazemos</div><h2>Cada serviço com a medida certa</h2>
+ <div class="srv">
+  <article><div class="ph"><img src="img/box-srv.jpg" alt="Box de vidro para banheiro" loading="lazy" width="1080" height="810"></div><h3>Box de banheiro</h3><p>Box de vidro para banheiro, inclusive os pequenos: o dono vai até o local, mede e indica como fica melhor.</p><a href="#pedido">Pedir orçamento</a></article>
+  <article><div class="ph"><img src="img/porta-srv.jpg" alt="Fechamento de vidro com portas de correr" loading="lazy" width="1200" height="675"></div><h3>Portas e fechamentos de vidro</h3><p>Portas de vidro e fechamento de ambiente, com ferragem e acabamento feitos no local.</p><a href="#pedido">Pedir orçamento</a></article>
+  <article><div class="ph"><img src="img/janela-srv.jpg" alt="Janela de vidro de correr" loading="lazy" width="1120" height="1260"></div><h3>Janelas de vidro</h3><p>Janelas de correr com vidro, vedação e instalação no seu apartamento ou casa.</p><a href="#pedido">Pedir orçamento</a></article>
+  <article><div class="ph"><img src="img/esq-srv.jpg" alt="Esquadria de alumínio com vidro" loading="lazy" width="1120" height="1500"></div><h3>Esquadrias de alumínio</h3><p>Esquadrias de alumínio com vidro para áreas de serviço, cozinhas e banheiros.</p><a href="#pedido">Pedir orçamento</a></article>
+  <article><div class="ph"><img src="img/balcao-srv.jpg" alt="Proteção de vidro sobre balcão de comércio" loading="lazy" width="1200" height="1100"></div><div><h3>Proteção de vidro para balcão</h3><p style="margin:14px 0">Peças de vidro sob medida para balcão de comércio, com base e fixação.</p><a href="#pedido">Pedir orçamento</a></div></article>
+ </div></div></section>
+
+<section class="dk" id="trabalhos"><div class="in">
+ <div class="lab">Trabalhos feitos</div><h2>Instalações de verdade, no cliente</h2>
+ <div class="gal">
+  <figure class="w"><img src="img/porta-gal.jpg" alt="Fechamento de vidro" loading="lazy" width="660" height="880"></figure>
+  <figure><img src="img/box-gal.jpg" alt="Detalhe de box de vidro" loading="lazy" width="840" height="840"></figure>
+  <figure><img src="img/janela-gal.jpg" alt="Detalhe de janela" loading="lazy" width="780" height="520"></figure>
+  <figure class="w"><img src="img/esq-gal.jpg" alt="Esquadria com vidro" loading="lazy" width="770" height="800"></figure>
+  <figure class="w"><img src="img/balcao-gal.jpg" alt="Vidro com suporte sobre balcão" loading="lazy" width="840" height="1030"></figure>
+ </div></div></section>
+
+<section><div class="in">
+ <div class="lab">Como funciona</div><h2>Do WhatsApp à instalação</h2>
+ <div class="passos" style="color:var(--t)">
+  <div><div class="n">1</div><h3>Mande a mensagem</h3><p style="color:var(--m)">Conte o que precisa no WhatsApp, com foto se puder.</p></div>
+  <div><div class="n">2</div><h3>Receba o orçamento</h3><p style="color:var(--m)">A gente passa o valor e combina a medição.</p></div>
+  <div><div class="n">3</div><h3>Instalação</h3><p style="color:var(--m)">Medição no local e instalação do serviço.</p></div>
+ </div>
+ <div class="med"><img src="img/medida.jpg" alt="Medição a laser dentro de um banheiro" loading="lazy" width="1200" height="675"></div>
+</div></section>
+
+<section class="dk"><div class="in">
+ <div class="lab">Avaliações</div><h2>Quem deu 5 estrelas</h2>
+ <div class="rev">
+  <blockquote class="l"><div class="st">★★★★★</div><p>Excelente trabalho! Seu Matos nos deu ideias quando veio medir o box do banheiro que é bem pequeno e não sabíamos como ficaria melhor. Foi o menor preço que encontrei e o melhor prazo, ele instalou 2 dias depois de medir. Fazem 3 meses que o box está colocado e não tivemos nenhuma fresta vazando água, nenhum problema de vedação, o material utilizado é bom. Recomendo com certeza!</p><cite>Mayandre B. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Excelente empresa, serviço 1000%, seu Laudir muito gente boa e um baita profissional, responsável e cuidadoso. Preço justo! Recomendo e indico para todos!</p><cite>Daniel O. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Ótimo atendimento, serviço de qualidade, rapido atendimento e preço competitivo</p><cite>Paulo A. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Serviço muito bem feito, atendimento cordial. Recomendo!</p><cite>Valéria K. · no Google</cite></blockquote>
+ </div></div></section>
+<style>.dk .rev blockquote{color:var(--t)}</style>
+
+<section id="pedido" class="dk" style="background:var(--k2)"><div class="in">
+ <div class="lab">Orçamento</div><h2>Monte o pedido de orçamento</h2>
+ <form data-pedido="5551993456288" data-oi="Oi, Vidraçaria Matos! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="box de banheiro" checked> Box de banheiro</label>
+   <label><input type="checkbox" value="porta ou fechamento de vidro"> Porta ou fechamento de vidro</label>
+   <label><input type="checkbox" value="janela de vidro"> Janela de vidro</label>
+   <label><input type="checkbox" value="esquadria de alumínio"> Esquadria de alumínio</label>
+   <label><input type="checkbox" value="proteção de vidro para balcão"> Vidro para balcão</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Santa Tereza, box de 1,20 m">
+  <p data-msg aria-live="polite">Oi, Vidraçaria Matos! Vim pelo site e quero pedir box de banheiro. Pode me passar um orçamento?</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5551993456288" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section><div class="in">
+ <div class="lab">Dúvidas</div><h2>Perguntas comuns</h2>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (51) 99345-6288. Conte o serviço, o bairro e, se puder, mande uma foto do local.</p></details>
+ <details><summary>Vocês vão até o local medir?</summary><p>Sim. Em avaliações, clientes contam que o Seu Matos foi até a casa medir o box antes de fazer.</p></details>
+ <details><summary>Onde fica a vidraçaria?</summary><p>Na R. Neves, 357, bairro Santa Tereza, em Porto Alegre.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda a sexta, das 9h às 18h (terça até as 19h), e sábado das 9h às 13h. Domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>Depende da medida e do vidro. Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="dk"><div class="in hor">
+ <div><div class="lab">Endereço</div><h3>Vidraçaria Matos</h3><p>R. Neves, 357<br>Santa Tereza, Porto Alegre - RS<br>CEP 90840-710</p><p>WhatsApp (51) 99345-6288</p><br><a class="btn" data-btn href="https://wa.me/5551993456288?text=Oi%2C%20Vidra%C3%A7aria%20Matos!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+ <div><div class="lab">Horário</div><h3>Quando atendemos</h3><ul><li>Segunda<span>9h às 18h</span></li><li>Terça<span>9h às 19h</span></li><li>Quarta<span>9h às 18h</span></li><li>Quinta<span>9h às 18h</span></li><li>Sexta<span>9h às 18h</span></li><li>Sábado<span>9h às 13h</span></li><li>Domingo<span>Fechado</span></li></ul></div>
+</div></section>
+<footer>Vidraçaria Matos · Porto Alegre, RS</footer>
+<a class="btn fixo" id="fx" data-btn href="https://wa.me/5551993456288?text=Oi%2C%20Vidra%C3%A7aria%20Matos!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
